@@ -203,7 +203,7 @@ mod tests {
     fn assert_program_id_arg(tokens: &TokenStream) {
         assert_tokenstream_eq(
             tokens,
-            "program_id : & ::solana_program::pubkey::Pubkey",
+            "program_id : & ::solana_pubkey::Pubkey",
         );
     }
 
@@ -263,7 +263,7 @@ mod tests {
         assert_program_id_arg(&pda_fn_args[0]);
         assert_tokenstream_eq(
             &pda_fn_args[1],
-            "owner : & ::solana_program::pubkey::Pubkey",
+            "owner : & ::solana_pubkey::Pubkey",
         );
 
         // Passes along owner only
